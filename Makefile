@@ -14,8 +14,8 @@ APP_VERSION =
 DIST_NAME = openfoam$(OPENFOAM_VERSION)-app
 INSTALL_DIR = /Applications
 
-PIXI_VERSION = 0.84.2
-PIXI_SHA256 = 86b4e47c6fbbf3da8aa47a2ad8ea2e1ec3f505ecf6d7d4c4fdaa203071690148
+PIXI_VERSION = 0.87.0
+PIXI_SHA256 = 0a48e0f393fe826df3439fefc20e1b1bb74f06c9d527329d4fcf843ae832d87f
 
 pixi_binary_url = https://github.com/prefix-dev/pixi/releases/download/v$(PIXI_VERSION)/pixi-aarch64-apple-darwin
 
