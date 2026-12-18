@@ -1,6 +1,6 @@
 # Build configuration
 SHELL = /bin/bash
-OPENFOAM_VERSION = 2606
+OPENFOAM_VERSION = 2612
 APP_NAME = OpenFOAM-v$(OPENFOAM_VERSION)
 
 OPENFOAM_TARBALL_URL = https://dl.openfoam.com/source/v$(OPENFOAM_VERSION)/OpenFOAM-v$(OPENFOAM_VERSION).tgz
