@@ -3,6 +3,9 @@
 
 # OpenFOAM.app
 
+| 🎉  [OpenFOAM v2612 is now available!](#-install) |
+| ---- |
+
 **Native OpenFOAM as a Mac app**, compiled from the [OpenFOAM source code](https://gitlab.com/openfoam/core/openfoam)
 
 [![CI](https://github.com/gerlero/openfoam-app/actions/workflows/ci.yml/badge.svg)](https://github.com/gerlero/openfoam-app/actions/workflows/ci.yml)
@@ -29,6 +32,16 @@ _Intel Mac? Running an older version of macOS? [See here](#-qa)_
 
 * Or, choose the OpenFOAM version(s) you want:
 
+    * **OpenFOAM v2612**
+
+        * Install with [Homebrew](https://brew.sh):
+
+            ```sh
+            brew install gerlero/openfoam/openfoam@2612
+            ```
+
+        * Or: [⬇️ manual download](https://github.com/gerlero/openfoam-app/releases/latest/download/openfoam2612-app.zip)
+
     * **OpenFOAM v2606**
 
         * Install with [Homebrew](https://brew.sh):
@@ -38,16 +51,6 @@ _Intel Mac? Running an older version of macOS? [See here](#-qa)_
             ```
 
         * Or: [⬇️ manual download](https://github.com/gerlero/openfoam-app/releases/latest/download/openfoam2606-app.zip)
-
-    * **OpenFOAM v2512**
-
-        * Install with [Homebrew](https://brew.sh):
-
-            ```sh
-            brew install gerlero/openfoam/openfoam@2512
-            ```
-
-        * Or: [⬇️ manual download](https://github.com/gerlero/openfoam-app/releases/latest/download/openfoam2512-app.zip)
 
     * _Need an older version of OpenFOAM? [See here](#-qa)_
 
@@ -68,7 +71,7 @@ openfoam
 If you did not install with Homebrew, you can get the same by invoking the following command (replace the path and app name as needed):
 
 ```sh
-/Applications/OpenFOAM-v2606.app/Contents/Resources/etc/openfoam
+/Applications/OpenFOAM-v2612.app/Contents/Resources/etc/openfoam
 ```
 
 
@@ -146,6 +149,10 @@ Whatever alternative you choose, please avoid opening an issue if something does
 <details><summary><b>Can I get an older version of OpenFOAM?</b></summary>
 
 If you need an older version of OpenFOAM, you can use an older release of **OpenFOAM.app**:
+
+* [**OpenFOAM-v2512.app** 2.3.0](https://github.com/gerlero/openfoam-app/releases/tag/v2.3.0)
+    * Homebrew: `brew install gerlero/openfoam/openfoam@2512`
+    * [⬇️ Apple silicon](https://github.com/gerlero/openfoam-app/releases/download/v2.3.0/openfoam2512-app.zip): tested with macOS 15 Sequoia through macOS 27 Golden Gate
 
 * **OpenFOAM-v2506.app** [2.1.2](https://github.com/gerlero/openfoam-app/releases/tag/v2.1.2)/[2.1.3](https://github.com/gerlero/openfoam-app/releases/tag/v2.1.3)
     * Homebrew: `brew install gerlero/openfoam/openfoam@2506`
